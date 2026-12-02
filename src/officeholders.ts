@@ -2,16 +2,12 @@
 // This file is automatically refreshed on the 1st of each month. Do not edit it by hand.
 // Logic that depends on this data belongs in a separate module; this file is overwritten wholesale.
 
-export const officeholderDataLastVerified = "September 1, 2026";
+export const officeholderDataLastVerified = "December 2, 2026";
 
 export const senatorsByState: Record<string, string[]> = {
   "MD": [
     "Angela D. Alsobrooks",
     "Chris Van Hollen"
-  ],
-  "OK": [
-    "Alan Armstrong",
-    "James Lankford"
   ],
   "WI": [
     "Tammy Baldwin",
@@ -136,6 +132,10 @@ export const senatorsByState: Record<string, string[]> = {
   "NM": [
     "Martin Heinrich",
     "Ben Ray Luján"
+  ],
+  "OK": [
+    "Kevin Hern",
+    "James Lankford"
   ],
   "HI": [
     "Mazie K. Hirono",
