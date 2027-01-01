@@ -4,7 +4,7 @@
 
 export type Representative = { district: number; name: string };
 
-export const representativeDataLastVerified = "September 1, 2026";
+export const representativeDataLastVerified = "January 1, 2027";
 
 /** Keyed by two-letter code. District 0 is an at-large seat, a Delegate, or the Resident Commissioner. */
 export const representativesByState: Record<string, Representative[]> = {
@@ -198,6 +198,10 @@ export const representativesByState: Record<string, Representative[]> = {
       "name": "Rick W. Allen"
     },
     {
+      "district": 13,
+      "name": "Everton Blair Jr."
+    },
+    {
       "district": 14,
       "name": "Clay Fuller"
     }
@@ -254,6 +258,10 @@ export const representativesByState: Record<string, Representative[]> = {
     {
       "district": 13,
       "name": "Adam Gray"
+    },
+    {
+      "district": 14,
+      "name": "Aisha Wahab"
     },
     {
       "district": 15,
@@ -330,10 +338,6 @@ export const representativesByState: Record<string, Representative[]> = {
     {
       "district": 33,
       "name": "Pete Aguilar"
-    },
-    {
-      "district": 34,
-      "name": "Jimmy Gomez"
     },
     {
       "district": 35,
@@ -807,7 +811,7 @@ export const representativesByState: Record<string, Representative[]> = {
   "OK": [
     {
       "district": 1,
-      "name": "Kevin Hern"
+      "name": "Mark Tedford"
     },
     {
       "district": 2,
@@ -948,10 +952,6 @@ export const representativesByState: Record<string, Representative[]> = {
     {
       "district": 3,
       "name": "Jeff Hurd"
-    },
-    {
-      "district": 4,
-      "name": "Lauren Boebert"
     },
     {
       "district": 5,

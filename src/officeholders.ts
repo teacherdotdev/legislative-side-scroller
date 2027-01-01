@@ -2,16 +2,12 @@
 // This file is automatically refreshed on the 1st of each month. Do not edit it by hand.
 // Logic that depends on this data belongs in a separate module; this file is overwritten wholesale.
 
-export const officeholderDataLastVerified = "September 1, 2026";
+export const officeholderDataLastVerified = "January 1, 2027";
 
 export const senatorsByState: Record<string, string[]> = {
   "MD": [
     "Angela D. Alsobrooks",
     "Chris Van Hollen"
-  ],
-  "OK": [
-    "Alan Armstrong",
-    "James Lankford"
   ],
   "WI": [
     "Tammy Baldwin",
@@ -52,6 +48,10 @@ export const senatorsByState: Record<string, string[]> = {
   "AL": [
     "Katie Boyd Britt",
     "Tommy Tuberville"
+  ],
+  "OH": [
+    "Sherrod Brown",
+    "Bernie Moreno"
   ],
   "NC": [
     "Ted Budd",
@@ -137,13 +137,13 @@ export const senatorsByState: Record<string, string[]> = {
     "Martin Heinrich",
     "Ben Ray Luján"
   ],
+  "OK": [
+    "Kevin Hern",
+    "James Lankford"
+  ],
   "HI": [
     "Mazie K. Hirono",
     "Brian Schatz"
-  ],
-  "OH": [
-    "Jon Husted",
-    "Bernie Moreno"
   ],
   "MS": [
     "Cindy Hyde-Smith",
@@ -209,7 +209,7 @@ export const senatorsByState: Record<string, string[]> = {
 
 export const governorsByStateName: Record<string, string> = {
   "Alabama": "Kay Ivey",
-  "Alaska": "Mike Dunleavy",
+  "Alaska": "Jonathan Kreiss-Tomkins",
   "Arizona": "Katie Hobbs",
   "Arkansas": "Sarah Huckabee Sanders",
   "California": "Gavin Newsom",
@@ -229,7 +229,7 @@ export const governorsByStateName: Record<string, string> = {
   "Maine": "Janet Mills",
   "Maryland": "Wes Moore",
   "Massachusetts": "Maura Healey",
-  "Michigan": "Gretchen Whitmer",
+  "Michigan": "Jocelyn Benson",
   "Minnesota": "Tim Walz",
   "Mississippi": "Tate Reeves",
   "Missouri": "Mike Kehoe",
@@ -238,7 +238,7 @@ export const governorsByStateName: Record<string, string> = {
   "Nevada": "Joe Lombardo",
   "New Hampshire": "Kelly Ayotte",
   "New Jersey": "Mikie Sherrill",
-  "New Mexico": "Michelle Lujan Grisham",
+  "New Mexico": "Deb Haaland",
   "New York": "Kathy Hochul",
   "North Carolina": "Josh Stein",
   "North Dakota": "Kelly Armstrong",
